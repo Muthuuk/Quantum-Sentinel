@@ -1,4 +1,6 @@
-# First version
+# Version 0.1.1
+The same app as version 0.1.0, published again so that Zenodo records it and gives it a DOI.
+
 Quantum-Sentinel helps a small organisation in the UK find where it relies on encryption that future quantum computers could break, and plan the change.
 - Your encryption list: name each thing you rely on, choose what kind it is, and answer three questions. Three made-up examples are included.
 - Priorities: four groups (act first, plan early, follow your suppliers, little affected), with the reason and the next step for each item.
