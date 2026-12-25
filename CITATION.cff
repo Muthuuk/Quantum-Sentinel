@@ -4,6 +4,7 @@ title: "Quantum-Sentinel: planning the move to post-quantum cryptography for sma
 version: 0.1.1
 date-released: 2026-12-25
 license: MIT
+doi: 10.5281/zenodo.25626250
 repository-code: "https://github.com/Muthuuk/Quantum-Sentinel"
 authors:
   - family-names: Ramachandran
