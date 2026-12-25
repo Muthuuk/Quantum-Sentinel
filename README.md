@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25626250.svg)](https://doi.org/10.5281/zenodo.25626250)
 
+**Live app:** https://quantum-sentinel-4ebc.onrender.com
+
 **Find the encryption that quantum computers could break, and plan the change.**
 
 Quantum-Sentinel is a free planning tool for small organisations in the UK. Encryption is the lock that keeps information private. One kind of lock in use today could be opened by a large quantum computer, and the UK's National Cyber Security Centre asks organisations to move to new locks by 2035. You list what you rely on, and the app shows what to change first.
