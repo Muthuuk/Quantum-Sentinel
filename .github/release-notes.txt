@@ -1,0 +1,10 @@
+# First version
+Quantum-Sentinel helps a small organisation in the UK find where it relies on encryption that future quantum computers could break, and plan the change.
+- Your encryption list: name each thing you rely on, choose what kind it is, and answer three questions. Three made-up examples are included.
+- Priorities: four groups (act first, plan early, follow your suppliers, little affected), with the reason and the next step for each item.
+- Plan to 2035: your items on the UK National Cyber Security Centre's dates of 2028, 2031 and 2035.
+- Ask your suppliers: six questions to send, and which suppliers to send them to.
+- Quantum explained: six short steps in plain language.
+- A narrated guided tour video and the "What is AI for cybersecurity?" explainer, both with captions.
+Three fixed rules can raise a priority but never lower it: long-lived private information, things that cannot be updated, and "Don't know" answers.
+Research prototype. It works only from the answers given and does not look at or test any system. The groups were set by the author from official guidance and have not yet been reviewed by an independent cryptography specialist. The list stays in the browser.

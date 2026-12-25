@@ -1,0 +1,29 @@
+{
+  "title": "Quantum-Sentinel: planning the move to post-quantum cryptography for small organisations (research prototype)",
+  "description": "An open-source browser app that helps a small organisation find where it relies on encryption that future quantum computers could break, and plan the change. The user lists what the organisation uses (website, email, remote access, cloud files, payments, devices, custom software, stored data) and answers three questions for each. The app's agents place each item in one of four groups (act first, plan early, follow your suppliers, little affected), give the reason and the next step, and put the items on the UK National Cyber Security Centre's dates of 2028, 2031 and 2035. Three fixed rules can raise a priority but never lower it. Also includes six questions for suppliers, a plain-language explainer, a guided tour video and an explainer video. The app works only from the user's answers, does not test any system, and keeps the list on the user's own device.",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Ramachandran, Muthu",
+      "orcid": "0000-0002-5303-3100"
+    }
+  ],
+  "keywords": [
+    "post-quantum cryptography",
+    "quantum computing",
+    "cryptographic inventory",
+    "harvest now decrypt later",
+    "cybersecurity",
+    "small organisations",
+    "V-EGRCSPbyD"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Muthuuk/Quantum-Sentinel",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
